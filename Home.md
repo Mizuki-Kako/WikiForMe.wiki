@@ -5,6 +5,7 @@ Python version確認
 python --version or python -V or python -VV  
 Python library確認  
 pip list  
+`pip install -U <package name>`でアップデート  
 PelicanとGitHubPagesでホームページを作製  
 
  
